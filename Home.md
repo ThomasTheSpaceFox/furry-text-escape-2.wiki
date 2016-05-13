@@ -3,4 +3,5 @@
 ### About this game:       
 First off, this game is a **Work In Progress!**        
          
-  
+         
+Questions? read the [[FAQ|FAQ]]      
