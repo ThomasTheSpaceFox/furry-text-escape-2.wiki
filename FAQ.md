@@ -4,7 +4,7 @@ Q1: What type of game is this?
 A1: A Text-based Escape game with block graphics, Written in Python.       
           
 Q2: what OS is this designed for?        
-A2: GNU/Linux. might work in similar systems.              
+A2: GNU/Linux. might work in similar systems. see: [[Tested Operating Systems|FAQ#tested-operating-systems]]             
 
 Q3: when will this game be finished?        
 A3: I have no idea. But stay tuned for the latest updates.       
