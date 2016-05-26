@@ -1,4 +1,6 @@
 ## Welcome to the furry-text-escape-2 wiki!       
+       
+![FTE2 icon](https://github.com/ThomasTheSpaceFox/furry-text-escape-2/raw/master/FTE2_48.png)
       
 ### About this game:       
 First off, this game is a **Work In Progress!**        
