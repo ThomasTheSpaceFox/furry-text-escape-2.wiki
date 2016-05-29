@@ -11,5 +11,7 @@ to see a list of Operating systems that are known to be able to run the game, se
 Questions? read the [[FAQ|FAQ]]    
      
 ### NEWS:      
-the original has been recreated using the new engine tech. you will find it as a BONUS episode in the episode selection menu!     
+- Episode 1 is now playable!!!       
+       
+- the original has been recreated using the new engine tech. you will find it as a BONUS episode in the episode selection menu!     
  
