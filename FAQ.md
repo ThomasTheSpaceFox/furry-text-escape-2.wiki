@@ -20,7 +20,7 @@ A5: in a haunted, abandoned, Prison.
          
             
 Q1: TIMG? TCR?     
-A1: that's my Terminal Image System. It is what i use to make the block graphics in the game. note the .TIMG files are the source files. while the .TCR files are the algorithmically generated escape codes that are actually used by the game. the plan is to Port T-IMG to python in the near future. more info can be found on the [T-IMG wiki](https://github.com/ThomasTheSpaceFox/T-IMG/wiki)
+A1: that's my Terminal Image System. It is what i use to make the block graphics in the game. note the .TIMG files are the source files. while the .TCR files are the algorithmically generated escape codes that are actually used by the game. More info can be found on the [T-IMG wiki](https://github.com/ThomasTheSpaceFox/T-IMG/wiki)
          
 Q2: Will you Port the original to python?     
 A2: there is a BONUS episode in the episode selection menu that re-creates the original using the new tech.
